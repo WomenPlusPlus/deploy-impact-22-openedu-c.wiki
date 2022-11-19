@@ -1,1 +1,1 @@
-Welcome to the deploy-impact-22-openedu-c wiki!
+Contact person for Wikimedia: danielapavia@gmail.com
